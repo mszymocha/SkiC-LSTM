@@ -1,0 +1,41 @@
+[project]
+name = "skiturns"
+version = "0.1.0"
+description = "Pipeline for Ski Turn Detection using hybrid LSTM"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "torch>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "scipy>=1.10.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "tqdm>=4.65.0",
+    "joblib>=1.3.0",
+    "tsgm>=0.1.0",
+    "fastdtw>=0.3.4",
+    "tensorflow-cpu>=2.20.0",
+    "tensorflow-probability>=0.25.0",
+    "tf-keras>=2.20.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.1.0",
+    "jupyter>=1.0.0",
+    "pyrefly>=0.46.3",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pyrefly]
+search-path = ["."]
+project-includes = [
+    "**/*.py*",
+]
